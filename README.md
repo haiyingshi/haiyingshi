@@ -43,11 +43,11 @@
 <!-- BLOG-POST-LIST:START -->
 | 📅 发布日期 | ✍️ 文章标题 |
 | :---: | :--- |
+| `2026-12-31` | [**个人桌面 AI 提效三件套实战：Cherry Studio、Prompt Optimizer 与沉浸式翻译协同配置指南**](https://haiyingshi.github.io/posts/2026-12-31-personal-ai-desktop-trio-practice) |
 | `2026-12-31` | [**Orca 多 Agent 并发编排架构实战：基于 Git Worktree 隔离、DAG 调度与浏览器闭环验收的工程实践**](https://haiyingshi.github.io/posts/2026-12-31-orca-multi-agent-engineering-practice) |
 | `2026-12-31` | [**AI 编程从零到一实战指南：配置 Codex、DeepSeek、Skills 与本地模型**](https://haiyingshi.github.io/posts/2026-12-31-ai-coding-agent-dev-workflow-practice) |
 | `2026-12-31` | [**AI 前端应用提效实战：把需求拆解、组件生成、联调与 Review 串成闭环**](https://haiyingshi.github.io/posts/2026-12-31-ai-frontend-efficiency) |
 | `2026-12-31` | [**AI 应用前端实战：从 SSE 流式渲染到 Tool Calling 状态机的工程拆解**](https://haiyingshi.github.io/posts/2026-12-31-ai-streaming-tool-calling-ui) |
-| `2026-12-31` | [**Vue 3 响应式性能优化清单：从 shallowRef 到 computed 缓存的实战边界**](https://haiyingshi.github.io/posts/2026-12-31-vue3-reactivity-performance) |
 <!-- BLOG-POST-LIST:END -->
 
 ---
