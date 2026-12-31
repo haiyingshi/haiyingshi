@@ -26,6 +26,10 @@ function formatDate(raw) {
   return `${y}-${m}-${day}`
 }
 
+function escapeCell(text) {
+  return text.replace(/\|/g, '\\|')
+}
+
 async function main() {
   const res = await fetch(FEED_URL)
   if (!res.ok) {
@@ -33,20 +37,26 @@ async function main() {
   }
 
   const xml = await res.text()
-  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)]
+  const rows = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)]
     .slice(0, MAX_POSTS)
     .map((m) => {
       const block = m[1]
-      const title = extractTag(block, 'title')
+      const title = escapeCell(extractTag(block, 'title'))
       const link = extractTag(block, 'link')
-      const date = formatDate(extractTag(block, 'pubDate'))
-      return date ? `- [${title}](${link}) \`${date}\`` : `- [${title}](${link})`
+      const date = formatDate(extractTag(block, 'pubDate')) || '-'
+      return `| \`${date}\` | [**${title}**](${link}) |`
     })
 
-  if (items.length === 0) {
+  if (rows.length === 0) {
     console.log('RSS 中暂未找到文章条目，跳过更新。')
     return
   }
+
+  const tableBlock = [
+    '| 📅 发布日期 | ✍️ 文章标题 |',
+    '| :---: | :--- |',
+    ...rows
+  ].join('\n')
 
   const readme = readFileSync(README_PATH, 'utf-8')
   const startIdx = readme.indexOf(START_MARKER)
@@ -58,7 +68,7 @@ async function main() {
   const updated =
     readme.slice(0, startIdx + START_MARKER.length) +
     '\n' +
-    items.join('\n') +
+    tableBlock +
     '\n' +
     readme.slice(endIdx)
 
@@ -68,7 +78,7 @@ async function main() {
   }
 
   writeFileSync(README_PATH, updated, 'utf-8')
-  console.log(`已同步 ${items.length} 篇文章到 README.md`)
+  console.log(`已同步 ${rows.length} 篇文章到 README.md`)
 }
 
 main().catch((err) => {
