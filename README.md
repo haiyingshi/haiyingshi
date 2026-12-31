@@ -25,6 +25,7 @@
 <!-- BLOG-POST-LIST:START -->
 - [用 VitePress + GitHub Actions + 腾讯云搭建个人技术体系](https://haiyingshi.github.io/posts/2026-12-31-blog-architecture) `2026-12-31`
 - [把 4核4G 腾讯云 Hermes Agent 改造成个人 AI 运维中枢](https://haiyingshi.github.io/posts/2026-12-31-hermes-agent-ops) `2026-12-31`
+- [Vue 3 响应式性能优化清单：从 shallowRef 到 computed 缓存的实战边界](https://haiyingshi.github.io/posts/2026-12-31-vue3-reactivity-performance) `2026-12-31`
 <!-- BLOG-POST-LIST:END -->
 
 ---
