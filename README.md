@@ -43,11 +43,11 @@
 <!-- BLOG-POST-LIST:START -->
 | 📅 发布日期 | ✍️ 文章标题 |
 | :---: | :--- |
+| `2026-12-31` | [**GitHub 高星实用 AI 开源精选：Codex、DeepSeek、Agent 开发与系统学习路线**](https://haiyingshi.github.io/posts/2026-12-31-github-high-star-ai-dev-learning-guide) |
 | `2026-12-31` | [**AI 前端应用提效实战：把需求拆解、组件生成、联调与 Review 串成闭环**](https://haiyingshi.github.io/posts/2026-12-31-ai-frontend-efficiency) |
 | `2026-12-31` | [**AI 应用前端实战：从 SSE 流式渲染到 Tool Calling 状态机的工程拆解**](https://haiyingshi.github.io/posts/2026-12-31-ai-streaming-tool-calling-ui) |
 | `2026-12-31` | [**Vue 3 响应式性能优化清单：从 shallowRef 到 computed 缓存的实战边界**](https://haiyingshi.github.io/posts/2026-12-31-vue3-reactivity-performance) |
 | `2026-12-31` | [**把 4核4G 腾讯云 Hermes Agent 改造成个人 AI 运维中枢**](https://haiyingshi.github.io/posts/2026-12-31-hermes-agent-ops) |
-| `2026-12-31` | [**用 VitePress + GitHub Actions + 腾讯云搭建个人技术体系**](https://haiyingshi.github.io/posts/2026-12-31-blog-architecture) |
 <!-- BLOG-POST-LIST:END -->
 
 ---
