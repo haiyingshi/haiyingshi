@@ -1,79 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
   <defs>
-    <linearGradient id="bgL" x1="0" y1="0" x2="1200" y2="264" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgL" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFBFD"/>
-      <stop offset="52%" stop-color="#F2F6FF"/>
+      <stop offset="55%" stop-color="#F2F6FF"/>
       <stop offset="100%" stop-color="#EEF9FF"/>
-    </linearGradient>
-    <radialGradient id="glow1L" cx="16%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2L" cx="88%" cy="82%" r="46%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.17"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="lineL" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#2563EB"/>
-      <stop offset="56%" stop-color="#6366F1"/>
-      <stop offset="82%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="brandL" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#1D4ED8"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#2563EB"/>
       <stop offset="100%" stop-color="#0891B2"/>
     </linearGradient>
-    <linearGradient id="logoBgL" x1="0" y1="0" x2="74" y2="74" gradientUnits="userSpaceOnUse">
+    <linearGradient id="logoBgL" x1="0" y1="0" x2="70" y2="70" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="55%" stop-color="#4F46E5"/>
       <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="262" rx="24" fill="url(#bgL)" stroke="#DCE7F9" stroke-width="1.8"/>
-  <rect x="1" y="1" width="1198" height="262" rx="24" fill="url(#glow1L)"/>
-  <rect x="1" y="1" width="1198" height="262" rx="24" fill="url(#glow2L)"/>
-  <rect x="80" y="1" width="1040" height="3" rx="1.5" fill="url(#lineL)"/>
-
-  <!-- Architectural dot cluster -->
-  <g fill="#64748B" opacity="0.22">
-    <circle cx="984" cy="48" r="1.8"/><circle cx="1010" cy="48" r="1.8"/><circle cx="1036" cy="48" r="1.8"/><circle cx="1062" cy="48" r="1.8"/><circle cx="1088" cy="48" r="1.8"/><circle cx="1114" cy="48" r="1.8"/><circle cx="1140" cy="48" r="1.8"/>
-    <circle cx="984" cy="72" r="1.8"/><circle cx="1010" cy="72" r="1.8"/><circle cx="1036" cy="72" r="1.8"/><circle cx="1062" cy="72" r="1.8"/><circle cx="1088" cy="72" r="1.8"/><circle cx="1114" cy="72" r="1.8"/><circle cx="1140" cy="72" r="1.8"/>
-    <circle cx="984" cy="96" r="1.8"/><circle cx="1010" cy="96" r="1.8"/><circle cx="1036" cy="96" r="1.8"/><circle cx="1062" cy="96" r="1.8"/><circle cx="1088" cy="96" r="1.8"/><circle cx="1114" cy="96" r="1.8"/><circle cx="1140" cy="96" r="1.8"/>
-  </g>
+  <rect x="1" y="1" width="1198" height="218" rx="22" fill="url(#bgL)" stroke="#DCE7F9" stroke-width="1.6"/>
 
   <!-- Brand Mark -->
-  <g transform="translate(56, 62)">
-    <rect width="76" height="76" rx="22" fill="url(#logoBgL)"/>
-    <path d="M23 23V53M53 23V53M23 38H45" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="53" cy="38" r="4" fill="#A5F3FC"/>
+  <g transform="translate(56, 75)">
+    <rect width="70" height="70" rx="19" fill="url(#logoBgL)"/>
+    <path d="M21 21V49M49 21V49M21 35H41" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="49" cy="35" r="3.8" fill="#A5F3FC"/>
   </g>
 
   <!-- Title & Subtitle -->
-  <text x="156" y="102" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="url(#brandL)" letter-spacing="-1.2">Haiyingshi</text>
-  <text x="158" y="137" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#475569">Frontend Engineering · AI Agent Workflows · Lightweight Cloud Ops</text>
+  <text x="150" y="106" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="800" fill="url(#brandL)" letter-spacing="-1">Haiyingshi</text>
+  <text x="152" y="140" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="500" fill="#475569">前端工程 · AI 工具实践 · 个人运维笔记</text>
 
-  <!-- Clean Tag Pills -->
-  <g transform="translate(56, 182)">
-    <rect x="0" y="0" width="168" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <circle cx="20" cy="18" r="4.2" fill="#2563EB"/>
-    <text x="34" y="23" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.2" font-weight="600" fill="#0F172A">Vue 3 &amp; TypeScript</text>
-
-    <rect x="182" y="0" width="184" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <circle cx="202" cy="18" r="4.2" fill="#6366F1"/>
-    <text x="216" y="23" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.2" font-weight="600" fill="#0F172A">AI Agent Workflows</text>
-
-    <rect x="380" y="0" width="194" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <circle cx="400" cy="18" r="4.2" fill="#0891B2"/>
-    <text x="414" y="23" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.2" font-weight="600" fill="#0F172A">Frontend Observability</text>
-  </g>
-
-  <!-- Right Editorial Site Card -->
-  <g transform="translate(856, 146)">
-    <rect width="288" height="74" rx="18" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.4"/>
-    <text x="22" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#2563EB" letter-spacing="0.8">PERSONAL TECH BLOG</text>
-    <text x="22" y="56" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">haiyingshi.github.io ↗</text>
+  <!-- Right Blog Link Pill -->
+  <g transform="translate(888, 84)">
+    <rect width="256" height="52" rx="26" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.4"/>
+    <text x="32" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600" fill="#1E40AF">haiyingshi.github.io ↗</text>
   </g>
 </svg>

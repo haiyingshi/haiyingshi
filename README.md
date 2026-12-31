@@ -73,5 +73,5 @@
 <br />
 
 <div align="center">
-  <sub>🌐 <a href="https://haiyingshi.github.io/">访问个人博客</a> · 📡 <a href="https://haiyingshi.github.io/rss.xml">RSS 订阅</a> · ✨ Build · Observe · Ship</sub>
+  <sub>🌐 <a href="https://haiyingshi.github.io/">访问个人博客</a> · 📡 <a href="https://haiyingshi.github.io/rss.xml">RSS 订阅</a></sub>
 </div>
