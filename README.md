@@ -43,11 +43,11 @@
 <!-- BLOG-POST-LIST:START -->
 | 📅 发布日期 | ✍️ 文章标题 |
 | :---: | :--- |
-| `2026-12-31` | [**Cherry Studio 深度工程实践：多模型路由、本地 RAG 知识库调优与 MCP 工作台搭建**](https://haiyingshi.github.io/posts/2026-12-31-cherry-studio-workstation-guide) |
-| `2026-12-31` | [**Prompt Optimizer 工程化实战：变量模板设计、多模型竞技场评测与 MCP / Docker 自托管**](https://haiyingshi.github.io/posts/2026-12-31-prompt-optimizer-engineering-guide) |
-| `2026-12-31` | [**沉浸式翻译工程化配置实战：自定义模型接入、专业术语 Prompt 与 PDF 双语工作流**](https://haiyingshi.github.io/posts/2026-12-31-immersive-translate-engineering-guide) |
-| `2026-12-31` | [**Orca 多 Agent 并发编排架构实战：基于 Git Worktree 隔离、DAG 调度与浏览器闭环验收的工程实践**](https://haiyingshi.github.io/posts/2026-12-31-orca-multi-agent-engineering-practice) |
-| `2026-12-31` | [**AI 编程从零到一实战指南：配置 Codex、DeepSeek、Skills 与本地模型**](https://haiyingshi.github.io/posts/2026-12-31-ai-coding-agent-dev-workflow-practice) |
+| `2026-12-31` | [**Cherry Studio 多模型与 MCP 工作台实战**](https://haiyingshi.github.io/posts/2026-12-31-cherry-studio-workstation-guide) |
+| `2026-12-31` | [**PromptCraft：手写提示词优化与 A/B 评测台**](https://haiyingshi.github.io/posts/2026-12-31-prompt-optimizer-engineering-guide) |
+| `2026-12-31` | [**沉浸式翻译：自定义模型与双语工作流**](https://haiyingshi.github.io/posts/2026-12-31-immersive-translate-engineering-guide) |
+| `2026-12-31` | [**Orca 多 Agent 并发编排实战**](https://haiyingshi.github.io/posts/2026-12-31-orca-multi-agent-engineering-practice) |
+| `2026-12-31` | [**AI 编程环境搭建与工作流实战**](https://haiyingshi.github.io/posts/2026-12-31-ai-coding-agent-dev-workflow-practice) |
 <!-- BLOG-POST-LIST:END -->
 
 ---
